@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Daily Jorney </title>
+
+  <link rel="icon" href="img/logo.png" />
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- nav begin -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top border-bottom border-3 border-dark">
+    <div class="container">
+      <a class="font2 navbar-brand fs-3" href="#">My daily Journey</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="font2 navbar-nav ms-auto mb-2 mb-lg-0 text-dark gap-3">
+          <li class="nav-item-a border border-3 border-dark">
+            <a class="nav-link " href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#article">Article</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#schedule">Schedule</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#profile">Profile</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#gallery">Gallery</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="login.php" target="_blank">Login</a>
+          </li>
+        </ul>
+      </div>
+      <div class="">
+        <button id="theme-toggle" class="">🌙</button>
+      </div>
+    </div>
+  </nav>
+  <!-- nav end -->
+
+  <!-- hero begin -->
+  <section id="hero" class="text-center p-5 text-sm-start">
+    <div class="container">
+      <div class="d-sm-flex flex-sm-row-reverse align-items-center justify-content-between">
+        <img src="img/karakter.png" class="img-fluid" width="300" alt="hero image" />
+        <div>
+          <h1 class="font">Hello, i'm Hanafi</h1>
+          <h4 class="font2 lead display-6">
+            welcome to my daily life
+          </h4>
+          </br></br>
+          <a class="text-reset text-decoration-none" href="#article">
+            <h3 class="start lead display-9  bg-success d-inline-block p-2 border-3px border border-3 border-dark">
+              Start
+            </h3>
+          </a>
+        </div>
+      </div>
+      <span id="tanggal"></span>
+      <span id="jam"></span>
+    </div>
+  </section>
+  <!-- hero end -->
+
+  <!-- article begin -->
+  <section id="article" class="bg-color border  border-3 border-dark text-center p-5">
+    <div class="container">
+      <h1 class="font2 fw-bold display-4 pb-3">Article</h1>
+      <div class="artikel row row-cols-1 row-cols-md-3 g-4 justify-content-center">
+        <div class="col">
+          <div class="card h-100 border border-3 border-dark">
+            <a href="https://id.wikipedia.org/wiki/Gunung_Sindoro">
+              <img src="img/sindoro.jpeg" class="card-img-top foto" alt="sindoro" /></a>
+            <div class="card-body">
+              <h5 class="font card-title">Gunung Sindoro</h5>
+              <p class="font2 card-text">
+                Gunung Sindoro adalah gunung pertama yang saya daki. Dari perjalanan inilah, tumbuh kecintaan saya
+                terhadap pendakian dan muncul keinginan untuk terus menjelajahi gunung-gunung lainnya.
+              </p>
+            </div>
+            <div class="card-footer border-top border-3 border-dark">
+              <a href="https://id.wikipedia.org/wiki/Gunung_Sindoro" class="text-decoration-none">
+                <small class="font2 text-body-secondary">Wonosobo</small></a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 border border-3 border-dark">
+            <a href="https://id.wikipedia.org/wiki/Gunung_Sumbing_(Jawa_Tengah)">
+              <img src="img/sumbing.jpeg" class="card-img-top foto" alt="Gunung Sumbing" /></a>
+            <div class="card-body">
+              <h5 class="font card-title">Gunung Sumbing</h5>
+              <p class="font2 card-text">
+                Ekspedisi Gunung Sumbing ini menjadi bagian dari perjalanan saya untuk melengkapi *Triple S* (Sindoro,
+                Sumbing, dan Slamet), tiga gunung tertinggi di Jawa Tengah. Sebuah perjalanan untuk menantang diri,
+                menikmati keindahan alam, dan menuntaskan satu per satu mimpi pendakian saya.
+              </p>
+            </div>
+            <div class="card-footer border-top border-3 border-dark">
+              <a href="https://id.wikipedia.org/wiki/Gunung_Sumbing_(Jawa_Tengah)" class="text-decoration-none">
+                <small class="font2 text-body-secondary">Wonosobo</small></a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <a href="https://id.wikipedia.org/wiki/Gunung_Slamet"></a>
+          <div class="card h-100 border border-3 border-dark">
+            <img src="img/slamet.jpeg" class="card-img-top" alt="Gunung Slamet" />
+            <div class="card-body">
+              <h5 class="font card-title">Gunung Slamet</h5>
+              <p class="font2 card-text">
+                Gunung Slamet menjadi gunung terakhir dalam perjalanan saya untuk mewujudkan mimpi menuntaskan Triple S
+                (Sindoro, Sumbing, dan Slamet). Pendakian ini terasa begitu istimewa karena bukan hanya menjadi penutup
+                dari sebuah perjalanan, tetapi juga menjadi gunung tertinggi yang pernah saya daki.
+              </p>
+            </div>
+            <div class="card-footer border-top border-3 border-dark">
+              <a href="https://id.wikipedia.org/wiki/Gunung_Slamet" class="text-decoration-none">
+                <small class="font2 text-body-secondary">Tegal</small></a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 border border-3 border-dark">
+            <a href="https://id.wikipedia.org/wiki/Kepulauan_Karimunjawa">
+              <img src="img/karimun.jpeg" class="card-img-top" alt="karimun" />
+            </a>
+            <div class="card-body">
+              <h5 class="font card-title">Karimunjawa</h5>
+              <p class="font2 card-text">
+                Ekspedisi ke Karimunjawa menjadi pengalaman berharga bagi saya dalam menjelajahi keindahan alam melalui
+                perjalanan laut. Ini adalah pengalaman yang memberikan kesan tersendiri, mulai dari perjalanan
+                menggunakan kapal hingga mencoba snorkeling untuk menyaksikan langsung keindahan bawah laut yang begitu
+                cantik dan memukau.
+              </p>
+            </div>
+            <div class="card-footer border-top border-3 border-dark">
+              <a href="https://id.wikipedia.org/wiki/Kepulauan_Karimunjawa" class="text-decoration-none">
+                <small class="font2 text-body-secondary">Jepara
+                </small>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 border border-3 border-dark">
+            <a href="https://www.instagram.com/marile.col?rpxt=MWdyODM3dngwdWw4Zg==">
+              <img src="img/marinasi.jpeg" class="card-img-top foto" alt="MariL'e" /></a>
+            <div class="card-body">
+              <h5 class="font card-title">MariL'e</h5>
+              <p class="font2 card-text">
+                MariL'e adalah bisnis pertama yang saya bangun bersama teman saya. Bisnis ini bergerak di bidang kuliner
+                dengan menawarkan produk olahan ikan marinasi yang segar, praktis, dan siap diolah. Kami hadir untuk
+                memudahkan pelanggan menikmati hidangan ikan tanpa perlu repot membersihkan atau membumbui ikan dari
+                awal. Dengan produk yang cukup digoreng, pelanggan dapat menyajikan hidangan ikan yang lezat dengan cara
+                yang lebih praktis dan tidak ribet.
+            </div>
+            <div class="card-footer border-top border-3 border-dark">
+              <a href="https://www.instagram.com/marile.col?rpxt=MWdyODM3dngwdWw4Zg==" class="text-decoration-none">
+                <small class="font2 text-body-secondary">Semarang</small></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- article end -->
+
+  <!--schedule begin -->
+
+  <section id="schedule" class="border border-3 border-dark text-center p-5">
+    <div class="container">
+      <h1 class="font2 fw-bold display-4 pb-3">Schedule</h1>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-4 g-4 justify-content-center">
+      <div class="col">
+        <div class="card h-100 border border-3 border-dark">
+          <div class="card-header bg-primary text-white fw-bold font2">
+            Senin
+          </div>
+          <div class="card-body">
+            <p class="font2 mb-3"><strong>07:00 - 09:30</strong>
+              <br />Logika Informatika<br />Ruangan H.3.8
+            </p>
+            <p class="font2 mb-2"><strong>09:00 - 12:00</strong>
+              <br />Probabilitas dan Statistik<br />Ruangan H.4.1
+            </p>
+            <p class="font2 mb-0"><strong>16:20 - 18:00</strong>
+              <br />Basis Data<br />Ruangan H.4.9
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 border border-3 border-dark">
+          <div class="card-header bg-success text-white fw-bold font2">
+            Selasa
+          </div>
+          <div class="card-body">
+            <p class="font2 mb-3"><strong>14:10 - 15:50</strong>
+              <br />Pemograman Berbasis Web<br />Ruangan H.7.1
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 border border-3 border-dark">
+          <div class="card-header bg-danger text-white fw-bold font2">
+            Rabu
+          </div>
+          <div class="card-body">
+            <p class="font2 mb-2"><strong>09:30 - 12:00</strong>
+              <br />Rekayasa Perangkat Lunak<br />Ruangan H.5.10
+            </p>
+            <p class="font2 mb-0"><strong>12:30 - 15:00</strong>
+              <br />Kriptografi<br />Ruangan kulino
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 border border-3 border-dark">
+          <div class="card-header bg-warning text-white fw-bold font2">
+            kamis
+          </div>
+          <div class="card-body">
+            <p class="font2 mb-3"><strong>08:40 - 10:20</strong>
+              <br />Basis Data<br />Ruangan H.7.1
+            </p>
+            <p class="font2 mb-2"><strong>12:30 - 15:00</strong>
+              <br />Sistem Operasi<br />Ruangan H.3.1
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 border border-3 border-dark">
+          <div class="card-header bg-info text-white fw-bold font2">
+            Jumat
+          </div>
+          <div class="card-body">
+            <p class="font2 mb-3"><strong>12:30 - 15:00</strong>
+              <br />Penambangan Data<br />Ruangan H.5.1
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 border border-3 border-dark">
+          <div class="card-header bg-secondary text-white fw-bold font2">
+            Sabtu
+          </div>
+          <div class="card-body">
+            <p class="font2 mb-3"><strong>11:00 - 12:00 </strong>
+              <br />COD Ikan Lele<br />
+            </p>
+            <p class="font2 mb-2"><strong>16:00 - 18:00</strong>
+              <br />Prepare jualan CFD
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 border border-3 border-dark">
+          <div class="card-header bg-dark text-white fw-bold font2">
+            Minggu
+          </div>
+          <div class="card-body">
+            <p class="font2 mb-3"><strong>06:00 - 12:00</strong>
+              <br />Jualan di CFD Kalibanteng
+            </p>
+            <p class="font2 mb-2"><strong>18:30 - 21:00</strong>
+              <br />Cek Tugas dan Belajar
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--schedule end-->
+
+  <!--Profile begin-->
+
+  <section id="profile" class="border border-3 border-dark text-center p-5">
+    <div class="container">
+      <h1 class="font2 fw-bold display-4 pb-3">Profile</h1>
+      <div class="d-flex flex-column flex-md-row align-items-center justify-content-center gap-4">
+        <img src="img/hanafi.jpeg" alt="foto profile"
+          class="rounded-circle border border-3 border-dark object-fit-cover mb-2" width="200" height="200">
+        <div class="card card-profile border border-3 border-dark">
+          <div class="card-body">
+            <h4 class="font fw-bold mb-3">Hanafi</h4>
+            <table class="table font2 mb-0 text-center align-middle">
+              <tbody>
+                <tr>
+                  <th scope="row">NIM</th>
+                  <td>:</td>
+                  <td>A11.2025.16540</td>
+                </tr>
+                <tr>
+                  <th scope="row">Program Studi</th>
+                  <td>:</td>
+                  <td>Teknik Informatika</td>
+                </tr>
+                <tr>
+                  <th scope="row">Email</th>
+                  <td>:</td>
+                  <td>111202516540@mhs.dinus.ac.id</td>
+                </tr>
+                <tr>
+                  <th scope="row">No tlp</th>
+                  <td>:</td>
+                  <td>+895 8068 50805</td>
+                </tr>
+                <tr>
+                  <th scope="row">Alamat</th>
+                  <td>:</td>
+                  <td>Jl.Dr Ismangil II,Semarang Barat</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--Profile end-->
+
+  <!-- gallery begin -->
+  <section id="gallery" class="text-center p-5 border-bottom border-3 border-dark">
+    <div class="container">
+
+      <h1 class="font2 fw-bold display-4 pb-3">Gallery</h1>
+
+      <div id="carouselExample" class="carousel slide border border-3 border-dark">
+
+        <div class="carousel-inner">
+
+          <div class="carousel-item active">
+            <div class="ratio ratio-16x9">
+              <img src="img/banda.jpg" class="img-fluid w-100 h-100 object-fit-cover" alt="Banda">
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="ratio ratio-16x9">
+              <img src="img/karimunjawa.jpeg" class="img-fluid w-100 h-100 object-fit-cover" alt="Karimunjawa">
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="ratio ratio-16x9">
+              <img src="img/Pulau_Padar.jpg" class="img-fluid w-100 h-100 object-fit-cover" alt="Pulau Padar">
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="ratio ratio-16x9">
+              <img src="img/bluefire.png" class="img-fluid w-100 h-100 object-fit-cover" alt="Blue Fire">
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="ratio ratio-16x9">
+              <img src="img/bromo.avif" class="img-fluid w-100 h-100 object-fit-cover" alt="Bromo">
+            </div>
+          </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+
+          <span class="carousel-control-prev-icon"></span>
+          <span class="visually-hidden">Previous</span>
+
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+
+          <span class="carousel-control-next-icon"></span>
+          <span class="visually-hidden">Next</span>
+
+        </button>
+
+      </div>
+
+    </div>
+  </section>
+  <!-- gallery end -->
+
+  <!-- footer begin -->
+  <footer class="bg-color text-center p-2">
+    <div>
+      <a href="https://www.instagram.com/foerzzyy"><i class="bi bi-instagram h2 p-2 text-dark"></i></a>
+      <a href="https://twitter.com"><i class="bi bi-twitter h2 p-2 text-dark"></i></a>
+      <a href="https://wa.me/62859806850805"><i class="bi bi-whatsapp h2 p-2 text-dark"></i></a>
+    </div>
+
+    <div class="mt-3 font2 fs-3">Hanafi &copy; 2026</div>
+  </footer>
+  <!-- footer end -->
+
+  <!--Tombol back to top-->
+  <button id="backToTop" class="btn btn-danger rounded-circle position-fixed bottom-0 end-0 m-3 d-none">
+    <i class="bi bi-arrow-up" title="Back To Top" </button>
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+      <script src="script.js"></script>
+</body>
+
+</html>
